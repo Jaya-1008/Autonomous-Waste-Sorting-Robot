@@ -1,0 +1,26 @@
+# Blender 5.2.1 LTS MTL File: 'None'
+# www.blender.org
+
+newmtl M_PL_Bottles_Water500_clean
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 2
+map_Kd ../textures/T_SM_PL_Bottles_Water500_clean_BaseColor.png
+map_Ns ../textures/T_SM_PL_Bottles_Water500_clean_Roughness.jpg
+map_refl ../textures/T_SM_PL_Bottles_Water500_clean_Metallic.jpg
+map_Bump -bm 1.000000 ../textures/T_SM_PL_Bottles_Water500_clean_Normal.png
+
+newmtl M_PL_Bottles_Water500_clean_Blend
+Ka 1.000000 1.000000 1.000000
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+illum 2
+map_Kd ../textures/T_SM_PL_Bottles_Water500_clean_BaseColor.png
+map_Ns ../textures/T_SM_PL_Bottles_Water500_clean_Roughness.jpg
+map_refl ../textures/T_SM_PL_Bottles_Water500_clean_Metallic.jpg
+map_d ../textures/T_SM_PL_Bottles_Water500_clean_BaseColor.png
+map_Bump -bm 1.000000 ../textures/T_SM_PL_Bottles_Water500_clean_Normal.png
